@@ -1,5 +1,7 @@
 # Wholesale Margin & Reorder Lab
 
+[![Offline verification](https://github.com/sakshianil/wholesale-margin-reorder-lab/workflows/Offline%20verification/badge.svg?branch=main)](https://github.com/sakshianil/wholesale-margin-reorder-lab/actions/workflows/ci.yml)
+
 **Original commercial analytics portfolio project • Node.js • offline scenario engine • reproducible tests**
 
 A hospitality tea-wholesale planning exercise: can an order meet a contribution target after product, packaging, freight, handling and channel fees, and when should inventory be reviewed for a reorder?

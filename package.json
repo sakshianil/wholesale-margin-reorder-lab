@@ -1,0 +1,14 @@
+{
+  "name": "wholesale-margin-reorder-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Synthetic wholesale margin and reorder planning",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "demo": "node margin.js data/scenario.json",
+    "report": "node report.js data/scenario.json"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

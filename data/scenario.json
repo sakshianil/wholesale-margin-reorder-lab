@@ -1,0 +1,22 @@
+{
+  "name": "Harbour House café — fictional tea supply order",
+  "sku": "DEMO-TEA-24",
+  "quantityPacks": 48,
+  "bagsPerPack": 24,
+  "priceCents": 720,
+  "productCostCents": 310,
+  "packagingCostCents": 45,
+  "freightCents": 1250,
+  "handlingCents": 250,
+  "channelFeeBps": 300,
+  "targetContributionBps": 2000,
+  "demandPacksPerDay": 3,
+  "leadTimeDays": 7,
+  "safetyDays": 4,
+  "reviewDays": 14,
+  "onHandPacks": 19,
+  "onOrderPacks": 6,
+  "backorderPacks": 2,
+  "minOrderPacks": 24,
+  "orderMultiplePacks": 12
+}
